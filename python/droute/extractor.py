@@ -21,7 +21,7 @@ try:
 except ImportError:
     HAS_XARRAY = False
 
-from ._symfluence_compat import ModelResultExtractor
+from symfluence.core.modeling.base import ModelResultExtractor
 
 
 class DRouteResultExtractor(ModelResultExtractor):

@@ -14,7 +14,10 @@ from typing import TYPE_CHECKING, Any, Dict
 
 import numpy as np
 
-from ._symfluence_compat import BaseTopologyGenerator, TopologyData
+from symfluence.core.modeling.utilities.base_topology_generator import (
+    BaseTopologyGenerator,
+    TopologyData,
+)
 
 if TYPE_CHECKING:
     from droute.preprocessor import DRoutePreProcessor

@@ -14,7 +14,8 @@ from pathlib import Path
 from shutil import copyfile
 from typing import Any, Dict, Optional
 
-from ._symfluence_compat import BaseModelPreProcessor, GeospatialUtilsMixin
+from symfluence.core.geometry_utils import GeospatialUtilsMixin
+from symfluence.core.modeling.base import BaseModelPreProcessor
 from .mixins import DRouteConfigMixin
 from .network_adapter import DRouteNetworkAdapter
 

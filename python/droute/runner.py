@@ -15,8 +15,7 @@ from typing import Any, Dict, Optional
 import numpy as np
 
 from symfluence.core.exceptions import ModelExecutionError, symfluence_error_handler
-
-from ._symfluence_compat import BaseModelRunner
+from symfluence.core.modeling.base import BaseModelRunner
 from .mixins import DRouteConfigMixin
 from .network_adapter import DRouteNetworkAdapter
 
@@ -320,7 +319,7 @@ class DRouteRunner(BaseModelRunner, DRouteConfigMixin):  # type: ignore[misc]
         import pandas as pd
         import xarray as xr
 
-        from ._symfluence_compat import (
+        from symfluence.core.modeling.utilities.runoff_loader import (
             detect_runoff_variable,
             fix_time_precision,
             resolve_runoff_file,
