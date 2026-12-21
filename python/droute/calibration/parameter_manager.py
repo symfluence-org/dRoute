@@ -38,8 +38,7 @@ from typing import Any, Dict, List, Optional
 import numpy as np
 
 from symfluence.core.exceptions import ConfigurationError
-
-from .._symfluence_compat import BaseParameterManager
+from symfluence.core.calibration.parameters.base_parameter_manager import BaseParameterManager
 from .bounds import (
     DEFAULT_REGION_PARAMS,
     DROUTE_REGION_PARAM_BOUNDS,

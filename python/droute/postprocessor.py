@@ -11,7 +11,7 @@ Uses StandardModelPostProcessor for reduced boilerplate.
 from pathlib import Path
 from typing import Optional
 
-from ._symfluence_compat import StandardModelPostProcessor
+from symfluence.core.modeling.base import StandardModelPostProcessor
 
 
 class DRoutePostProcessor(StandardModelPostProcessor):

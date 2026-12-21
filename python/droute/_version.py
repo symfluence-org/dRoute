@@ -2,4 +2,4 @@
 # Copyright (C) 2025 SYMFLUENCE Team <dev@symfluence.org>
 """Version information for droute."""
 
-__version__ = "0.6.1"
+__version__ = "0.7.0"

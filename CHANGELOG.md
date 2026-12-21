@@ -5,6 +5,24 @@ All notable changes to dRoute will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.7.0] - 2026-12-21
+
+### Added
+- Water transfers (diversions, headraces, natural bifurcations, groundwater links) and level-pool lake
+  nodes for hydrofabric routing; see `docs/transfers_and_lakes.md`. The network adapter reads the
+  optional `terminal_type` from `topology.nc`.
+- Multi-timestep Muskingum-Cunge adjoint through Enzyme.
+
+### Changed
+- The optional SYMFLUENCE integration imports `symfluence.core.*` directly. The `symfluence` extra now
+  requires `symfluence>=0.10.0`; the fallback to the module paths of 0.9.2 and earlier is removed.
+- SYMFLUENCE components are registered lazily, so plugin discovery does not load the calibration stack.
+- Relicensed to Apache-2.0.
+- yaml-cpp is no longer a build dependency.
+
+### Fixed
+- Coupled calibration worker: end-to-end runs, GRU-area runoff scaling and the single-gauge fallback.
+
 ## [0.5.1] - 2025-12-28
 - Package BMI header in sdist to avoid network fetch during build.
 - Set CMake policy minimum to support newer CMake versions in build environments.

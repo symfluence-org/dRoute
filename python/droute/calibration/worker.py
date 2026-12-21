@@ -24,8 +24,8 @@ import pandas as pd
 
 from symfluence.core.constants import ModelDefaults
 from symfluence.core.mixins.project import resolve_data_subdir
-
-from .._symfluence_compat import BaseWorker, WorkerTask, kge, nse
+from symfluence.core.calibration.workers.base_worker import BaseWorker, WorkerTask
+from symfluence.core.metrics.metrics import kge, nse
 
 # Try to import dRoute
 try:
